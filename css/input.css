@@ -1,9 +1,12 @@
 @import "tailwindcss";
 
 @theme {
-    --color-primary-col:#202938;
+    --color-primary-col:#1e40ae;
     --color-white-shade: #f6f6f6;
+    --color-gold: #f49e0b
+    --color-deep-blue: #131a2a
     --animate-turn: rotate 3s ease-in-out 2s infinite;
+    --breakpoint-3xl: 104rem
 }
 
 @keyframes rotate {
@@ -19,3 +22,15 @@
 /* .do-animate {
     animation: rotate 3s ease-in-out 2s infinite;
 } */
+
+.card {
+   @apply m-4 bg-amber-950 w-full mx-60 py-10 px-5 flex flex-col gap-4 border border-black/15 rounded-3xl overflow-hidden shadow-2xl relative before:absolute before:left-0 before:top-0 before:w-full before:h-0 before:bg-black/40 hover:before:h-full transition duration-500 ease-in-out
+}
+
+.navlink-active {
+    @apply text-primary-col
+}
+
+.container {
+    @apply w-9/10 mx-auto 2xl:w-3/5
+}

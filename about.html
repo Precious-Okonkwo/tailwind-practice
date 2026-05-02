@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./css/output.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+</head>
+<body>
+    
+    <header class="h-18 w-full border-b border-black/10 sticky top z-50 bg-white-shade shadow-xl">
+        <nav class="h-full flex items-center justify-between px-4 relative">
+            <div class="font-bold">
+                <h1>Skyline Consulting</h1>
+            </div>
+
+            <!-- Desktop-->
+            <ul class="hidden lg:flex gap-8 items-center">
+                <li>
+                    <a href="#" class="text-black/85 hover:text-primary-col font-medium navlink-active">Home</a>
+                </li>
+                <li>
+                    <a href="#" class="text-black/85 hover:text-primary-col font-medium">About</a>
+                </li>
+                <li>
+                    <a href="#" class="text-black/85 hover:text-primary-col font-medium">Services</a>
+                </li>
+                <li>
+                    <a href="#" class="text-black/85 hover:text-primary-col font-medium">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Mobile-->
+            <div class="lg:hidden">
+                <button>
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <ul class="absolute top-full left-0 bg-white-shade border-t border-black/10 w-3/5 max-w-60 h-[calc(100vh-4.5rem)] hidden flex-col gap-5 justify-center items-center">
+                    <li>
+                        <a href="#" class="text-black/85 hover:text-primary-col font-medium navlink-active">Home</a>
+                    </li>
+                    <li>
+                        <a href="#" class="text-black/85 hover:text-primary-col font-medium">About</a>
+                    </li>
+                    <li>
+                        <a href="#" class="text-black/85 hover:text-primary-col font-medium">Services</a>
+                    </li>
+                    <li>
+                        <a href="#" class="text-black/85 hover:text-primary-col font-medium">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="w-full h-[calc(100vh-4.5rem)] relative ">
+            <div class="relative z-2">
+                <h2 class="text-white-shade">Building better business solution</h2>
+
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Molestiae eius aliquam voluptatem!</p>
+
+                <div>
+                    <a href="#">Get Started</a>
+                    <a href="#">Learn More</a>
+                </div>
+            </div>
+
+            <!-- overlay -->
+            <div class="absolute left-0 top-0 bg-primary-col/80 w-full h-full z-1"></div>
+        </section>
+    </main>
+</body>
+</html>
