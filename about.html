@@ -11,7 +11,7 @@
 </head>
 <body>
     
-    <header class="h-18 w-full border-b border-black/10 sticky top z-50 bg-white-shade shadow-xl">
+    <header class="h-18 w-full border-b border-black/10 sticky top-0 z-50 bg-white-shade shadow-xl">
         <nav class="h-full flex items-center justify-between px-4 relative">
             <div class="font-bold">
                 <h1>Skyline Consulting</h1>
@@ -58,21 +58,136 @@
     </header>
 
     <main>
-        <section class="w-full h-[calc(100vh-4.5rem)] relative ">
-            <div class="relative z-2">
-                <h2 class="text-white-shade">Building better business solution</h2>
+        <section class="w-full h-[calc(100vh-4.5rem)] bg-[url('/images/bg-image.jpeg')] bg-center bg-no-repeat bg-cover relative ">
+            <div class=" h-full relative z-2 flex flex-col gap-6 justify-center items-center">
+                <h2 class="text-white-shade font-bold text-4xl lg:text-5xl 2xl:text-7xl text-center w-9/10 max-w-120 2xl:max-w-180 capitalize">Building better business solution</h2>
 
-                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Molestiae eius aliquam voluptatem!</p>
+                <p class="text-white-shade text-center w-9/10 max-w-120 2xl:max-w-180 text-sm lg:text-xl 2xl:text-2xl">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Molestiae eius aliquam voluptatem!</p>
 
-                <div>
-                    <a href="#">Get Started</a>
-                    <a href="#">Learn More</a>
+                <div class="flex flex-col gap-2">
+                    <a href="#" class="bg-gold text-white-shade py-3 px-16 rounded-2xl">Get Started</a>
+                    <a href="#" class="border border-white-shade py-3 px-16 rounded-2xl text-white-shade">Learn More</a>
                 </div>
             </div>
 
             <!-- overlay -->
-            <div class="absolute left-0 top-0 bg-primary-col/80 w-full h-full z-1"></div>
+           <div class="absolute left-0 top-0 bg-primary-col/80 w-full h-full z-1"></div>
         </section>
+
+        <!-- Services -->
+        <section class=" w-full bg-blue-50/50 py-16">
+            <div class="w-9/10 max-w-7xl mx-auto flex flex-col gap-6">
+                <div class="flex flex-col gap-2 items-center">
+                    <h2 class="font-bold text-2xl lg:text-3xl 2xl:text-4xl">Our Services</h2>
+
+                    <p class="text-black/60 font-medium text-sm text-center w-9/10 max-w-120 2xl:text-lg">
+                       Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit, quo.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- First Card -->
+                    <div class="flex flex-col gap-4 border border-black/10 py-8 px-4 rounded-2xl shadow-xl bg-white-shade">
+                        <span class="self-start w-10 h-10 flex justify-center items-center bg-blue-600/10 rounded-lg">
+                            <i class="fa-solid fa-chart-line text-primary-col"></i>
+                        </span>
+
+                        <h3 class="font-bold">Business Strategy</h3>
+
+                        <p class="text-sm text-black/70">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Totam perferendis autem nulla exercitationem sit ipsum maxime repudiandae minima beatae similique?</p>
+                    </div>
+
+                    <!-- Second Card -->
+                    <div class="flex flex-col gap-4 border border-black/10 py-8 px-4 rounded-2xl shadow-xl">
+                        <span class="self-start w-10 h-10 flex justify-center items-center bg-amber-400/10 rounded-lg">
+                            <i class="fa-solid fa-magnifying-glass text-gold"></i>
+                        </span>
+
+                        <h3 class="font-bold">Market Research</h3>
+
+                        <p class="text-sm text-black/70">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis dignissimos aperiam quod iste iusto alias rerum deleniti rem laudantium in!</p>
+                    </div>
+
+                    <!-- Third Card -->
+                    <div class="flex flex-col gap-4 border border-black/10 py-8 px-4 rounded-2xl shadow-xl">
+                        <span class="self-start w-10 h-10 flex justify-center items-center bg-green-600/10 rounded-lg">
+                            <i class="fa-solid fa-calculator text-green-600"></i>
+                        </span>
+
+                        <h3 class="font-bold">Financial Consulting</h3>
+
+                        <p class="text-sm text-black/70">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque eaque saepe repellendus nostrum dolorum porro culpa placeat rerum quo autem!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white w-full py-16">
+            <div class="w-9/10 max-w-7xl mx-auto flex flex-col md:flex-row gap-8">
+                <article class="flex flex-col gap-5 w-full md:w-1/2">
+                    <h2 class="font-bold text-lg md:text-xl lg:text-2xl 2xl:text-4xl">About Skyline Consulting</h2>
+
+                    <p class="lg:text-lg 2xl:text-xl">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam sed minima corporis quae aliquam! Ipsum, maxime, aliquam laudantium molestias aliquid mollitia, perspiciatis dolorem ipsam suscipit ex quod harum! Atque exercitationem voluptas quod magnam. Molestias, distinctio!</p>
+
+                    <p class="lg:text-lg 2xl:text-xl">Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit harum, voluptatem aliquam numquam autem ipsam laboriosam pariatur quia vitae perferendis reiciendis suscipit excepturi illo asperiores nam molestiae rerum quae porro explicabo repudiandae alias dolorum! Ad.</p>
+
+                    <div class="w-full md:w-1/2 flex gap-2 sm:gap-3">
+                        <p class="flex flex-col gap-1 items-center text-center">
+                            <span class="font-bold text-primary-col md:text-lg lg:text-2xl 2xl:text-3xl">500+</span>
+                            <span class="text-xs lg:text-sm font-medium text-black/70">Clients Served</span>
+                        </p>
+
+                        <p class="flex flex-col gap-1 items-center text-center">
+                            <span class="font-bold text-primary-col md:text-lg lg:text-2xl 2xl:text-3xl">10+</span>
+                            <span class="text-xs lg:text-sm font-medium text-black/70" >Years Experience</span>
+                        </p>
+
+                        <p class="flex flex-col gap-1 items-center text-center">
+                            <span class="font-bold text-primary-col md:text-lg lg:text-2xl 2xl:text-3xl">95%</span>
+                            <span class="text-xs lg:text-sm font-medium text-black/70" >Success Rate</span>
+                        </p>
+                    </div>
+                </article>
+
+                <div class="w-full md:w-1/2 min-h-60">
+                    <img src="/images/about-image (2).jpeg" alt="" alt="Board members in a meeting" class="w-full h-full object-cover aspect-4/3 rounded-2xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+         <section class="bg-deep-blue py-16 flex flex-col gap-8 2xl:gap-10">
+            <div class="flex flex-col gap-2 items-center">
+                <h2 class="text-white-shade font-bold text-2xl lg:text-3xl 2xl:text-4xl">Get In Touch</h2>
+
+                <p class="text-white-shade/85 font-medium text-sm text-center w-9/10 max-w-120 2xl:text-lg">
+                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugit, quibusdam!
+                </p>
+            </div>
+
+            <form class="bg-white-shade py-8 px-4 w-9/10 max-w-3xl mx-auto rounded-3xl shadow-xl shadow-white-shade/10 flex flex-col gap-4 lg:gap-7">
+            
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+                    <div class="flex flex-col gap-2">
+                        <label for="fullname" class="font-semibold text-sm">Full Name</label>
+                        <input type="text" id="fullname" placeholder="Your full name" class="input">
+                    </div>
+
+                    <div class="flex flex-col gap-2">
+                        <label for="email" class="font-semibold text-sm">Email</label>
+                        <input type="email" id="email" placeholder="Your@email.com" class="input">
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <label for="message" class="font-semibold text-sm">Message</label>
+                    <textarea id="message" placeholder="Tell us about your project or questions" rows="5" class="textarea"></textarea>
+                </div>
+                
+                <button class="bg-primary-col text-white-shade py-3.5 rounded-2xl font-semibold cursor-pointer active:translate-y-2">Send Message</button>
+            </form>
+         </section>
     </main>
 </body>
 </html>
